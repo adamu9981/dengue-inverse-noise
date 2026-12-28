@@ -4,7 +4,6 @@ MATLAB code for the manuscript "Physics-informed inverse problems with unknown n
 
 Authors: Adamu Yusha'u, Usa Wannasingha Humphries, Angkool Wangwongchai (King Mongkut's University of Technology Thonburi).
 
-TODO before publishing: check that the TRENDS licence allows redistribution of the case series; add the archive DOI.
 
 No toolboxes are needed. The programs were tested with GNU Octave 8.4; `run_thailand` to `run_variants`, `run_sirs`, `run_posterior`, `run_forecast` and `run_bayes_factor` were also run in MATLAB.
 
